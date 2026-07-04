@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 📧 تواصل مباشر
+    url: mailto:fartougarso@gmail.com
+    about: للأسئلة الخاصة أو الاستفسارات المباشرة
+  - name: 💬 المناقشات
+    url: https://github.com/fartougarso/matjar-almailf/discussions
+    about: للنقاشات العامة والأسئلة حول المشروع
